@@ -1,0 +1,99 @@
+{
+  "info": {
+    "name": "Teste Python",
+    "description": null,
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Get Focos",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "http://127.0.0.1:8001/api/focos",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1:8001"
+          ],
+          "path": [
+            "api",
+            "focos"
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    },
+    {
+      "name": "Create Foco",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "http://127.0.0.1:8001/api/focos/",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1:8001"
+          ],
+          "path": [
+            "api",
+            "focos",
+            ""
+          ],
+          "query": [],
+          "variable": []
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"nivel_foco\": 4,\n  \"tempo_minutos\": 25,\n  \"comentario\": \"Coding test python with backend project using FastAPI and SQLite\",\n  \"titulo\": \"Code Session\"\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      }
+    },
+    {
+      "name": "Get Diagnostico",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "auth": {
+          "type": "noauth"
+        },
+        "description": "",
+        "url": {
+          "raw": "http://localhost:8001/api/diagnosticos/",
+          "protocol": "http",
+          "host": [
+            "localhost:8001"
+          ],
+          "path": [
+            "api",
+            "diagnosticos",
+            ""
+          ],
+          "query": [],
+          "variable": []
+        }
+      }
+    }
+  ],
+  "variable": []
+}
